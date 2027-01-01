@@ -1,0 +1,10 @@
+{
+	"title": "JoinImageUtils&Tweaks by Kosmik",
+	"type": "ServerContent",
+	"tags": ["fun"],
+	"ignore": [
+		"*.psd",
+		"*.vcproj",
+		"*.svn*"
+	]
+}
